@@ -1,0 +1,95 @@
+html{scroll-padding-top:80px}
+.nav nav{gap:clamp(10px,1.8vw,28px)}
+.nav nav a,.eyebrow,.section-head span,.boot-name,.boot-progress,.boot-top,.boot-terminal{color:#aaa}
+.nav nav a:hover,.section strong,.section b,.award:hover,.contact-card a:hover{color:#ff4841}
+.nav nav a{font-size:10px}
+.boot-name{top:84%}
+.boot-logo{filter:drop-shadow(0 0 24px #ffcb0026)}
+.hero-machine.reveal{transform:translate(-50%,-50%)}
+.hero h1{line-height:.84}
+.hero p{color:#aaa}
+.hero-code,.hero-scroll,.machine-data,footer{color:#999}
+.section{padding-block:clamp(64px,7vw,125px)}
+.section-head{margin-bottom:clamp(28px,4vw,70px);gap:22px;align-items:baseline}
+.section-head h2,.gallery h2{font:800 clamp(25px,3.8vw,66px)/1.1 Orbitron,sans-serif;letter-spacing:-.04em;margin:0;text-transform:uppercase}
+.section h3{font:800 clamp(28px,3.3vw,60px)/1.08 Orbitron,sans-serif;letter-spacing:-.04em;margin:22px 0}
+.section p,.gallery p{font-size:14px;line-height:1.85;color:#b5b5b5;max-width:85ch}
+.split-grid,.contact-grid,.diag-intro,.partners{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:center;gap:6vw}
+.award{display:flex;align-items:center;gap:20px;border-block:1px solid #333;margin-top:30px;padding:18px 0;font-size:12px;line-height:1.7}
+.award strong{font:800 40px Orbitron}
+.terminal-card{min-height:0;transform:none}
+.terminal-top{justify-content:start;gap:6px}.terminal-top span{width:7px;height:7px;background:#444;border-radius:50%}.terminal-top span:first-child{background:red}.terminal-top b{margin-left:auto}
+.terminal-body p{font-size:clamp(10px,1vw,15px)}.terminal-body .terminal-cursor{padding:0;color:#ff5148}
+.dark,#gry{background:#090909}
+.diag-grid,.tiles,.shots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:38px}
+.diag-box,.project-card,.tile,.shots a{background:linear-gradient(130deg,#141414,#090909);border:1px solid #282828;position:relative;overflow:hidden;display:flex;flex-direction:column}
+.diag-box{padding:clamp(15px,2vw,35px)}
+.diag-box h4{font:700 clamp(14px,1.32vw,23px) Orbitron;margin:26px 0 0}
+.section small,.project-card span,.section b,.shots span{font:500 10px "Roboto Mono";letter-spacing:.13em}
+.section small,.project-card span,.shots span{color:#bbb}
+.diag-box b,.project-card b,.tile b{margin-top:auto;padding-top:22px}
+.project-card{padding:clamp(24px,3vw,56px);min-height:275px}
+.project-card.tune{grid-column:1/-1;background:radial-gradient(circle at 85% 30%,#480707,transparent 55%),#100908}
+.project-card img{position:absolute;width:40%;right:-6%;top:12%;transform:rotate(-8deg);border:1px solid #444;border-radius:10px;box-shadow:0 12px 30px black}
+.project-card.pro img{top:26%;width:48%;right:-11%}
+.project-card:has(img)>:not(img){max-width:63%}
+.project-card.basic-lite h3{font-size:clamp(23px,2.55vw,52px)}
+.project-card:hover,.tile:hover,.shots a:hover{border-color:#f33;box-shadow:0 12px 40px #000;transition:.25s}
+.manifesto h2{font-size:8.6vw;letter-spacing:-.06em;line-height:.93}
+.partners{gap:16px;margin:34px 0}.partners div{height:clamp(130px,14vw,220px);background:white;display:grid;place-items:center}
+.partners img{width:62%;max-height:100%;object-fit:contain}.partners div+div img{width:44%}
+.tiles{grid-template-columns:repeat(5,minmax(0,1fr))}
+.poster{aspect-ratio:1.82;background:url(../gry/games.png) var(--x) var(--y)/201% 201%;transition:transform .35s}
+.poster.extra{background-image:url(../gry/expansion.png);background-size:201% 302%}
+.tile:hover .poster{transform:scale(1.055)}
+.tile>div+div{padding:20px;display:flex;flex-direction:column;flex:1}
+.tile h3{font:700 clamp(16px,1.35vw,25px)/1.24 Orbitron,sans-serif;margin:12px 0 0}
+.tile p,.diag-box p{font-size:13px;line-height:1.65}
+.contact-card p{border-bottom:1px solid #333;padding:16px 0;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.contact-card a{color:white;overflow-wrap:anywhere}
+.subpage .back+.eyebrow{margin-top:60px}
+.subpage h1{font-size:clamp(38px,9vw,145px)}
+.tune-page h1{font-size:clamp(30px,8vw,118px)}
+.subgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.subgrid>div{overflow-wrap:anywhere}
+.gallery{margin:70px 0;border-top:1px solid #333;padding-top:28px}
+.gallery h2{margin-top:18px}
+.shots{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lite .shots{grid-template-columns:repeat(4,minmax(0,1fr))}
+.shots img{object-fit:contain;width:100%;aspect-ratio:1.6;background:#070707}
+.lite .shots img{aspect-ratio:.46}
+.shots span{padding:15px}
+#zoom{width:100%;max-width:100%;max-height:100dvh;background:none;border:0;color:white;padding:10px}
+#zoom::backdrop{background:#000f}body:has(#zoom[open]){overflow:hidden}
+#zoom div{display:flex;align-items:center;justify-content:center;gap:14px;font-size:12px;margin-bottom:10px}
+#zoom button{font-size:24px;color:#fff;background:#151515;border:1px solid #444;cursor:pointer;min-width:44px;height:44px}
+#zoom button:hover{background:#b11}
+#zoom img{width:100%;height:calc(100dvh - 100px);object-fit:contain;display:block}
+@media(max-width:1250px){.tiles{grid-template-columns:repeat(3,1fr)}.machine-data{right:30px}.nav nav a{font-size:9px}}
+@media(max-width:1040px){
+.nav nav{display:none}.menu-btn{display:block;cursor:pointer}
+.nav.open nav{display:grid;position:absolute;top:100%;width:100%;left:0;padding:16px 6vw;background:#090909;gap:0}
+.nav.open nav a{padding:14px;font-size:12px}
+.diag-grid,.shots,.lite .shots{grid-template-columns:repeat(2,minmax(0,1fr))}
+.subgrid{grid-template-columns:1fr}
+.boot-terminal{display:none}}
+@media(max-width:900px){.hero-machine.reveal{transform:translate(-50%,-50%) scale(.8)}.split-grid,.contact-grid,.diag-intro{grid-template-columns:1fr}.section-head h2{margin-top:14px}.section h3{font-size:30px}.machine-data{display:none}.project-card.basic-lite h3{font-size:5vw}}
+@media(max-width:700px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.tile>div+div{padding:13px}.tile h3{font-size:15px}.tile p{font-size:12px}.section small,.tile b{font-size:9px}.section p{font-size:13px}.partners,.shots{grid-template-columns:1fr}.partners img{max-width:240px}.partners div+div img{max-width:178px}.contact-card p{flex-wrap:wrap}.manifesto{min-height:60vh}.manifesto p{padding:0 22px;line-height:1.7}.hero h1{font-size:20vw}.hero-machine.reveal{opacity:.23}.hero-copy .eyebrow{line-height:1.7}.hero-actions{max-width:100%}.diag-grid{grid-template-columns:1fr}.terminal-body{padding:14px}.terminal-body p{font-size:10px}.project-card.basic-lite h3{font-size:6vw}.project-card:has(img) p{font-size:12px}.project-card.pro img{top:35%}.subgrid>div{padding:24px}.shots span{padding:10px;font-size:10px}.subpage h1{font-size:11vw}.tune-page h1{font-size:8.5vw}footer{flex-wrap:wrap;gap:16px}}
+@media(max-width:370px){.tiles{grid-template-columns:1fr}.section-head h2{font-size:22px}}
+@media(max-height:570px){.boot-core{transform:translate(-50%,-50%) scale(.5)}.boot-terminal{display:none}.boot-progress{bottom:20px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}canvas{display:none}}
+
+.boot-top img,.hero-code img,footer img{vertical-align:middle}
+.machine-core img{transform:translateY(-8px);filter:drop-shadow(0 0 14px #ffae0030)}
+.machine-core small{bottom:-12px;color:#ccc}
+footer{align-items:center}
+.project-card.tune{grid-column:auto}
+.project-card.hybrid{grid-column:1/-1}
+.project-card:is(.hybrid-lite,.hybrid){background:radial-gradient(ellipse at 100% 100%,#30100c,transparent 70%),#101010}
+.project-card:is(.hybrid-lite,.hybrid,.tune) h3{font-size:clamp(20px,2.38vw,46px);overflow-wrap:anywhere}
+.release{color:#ff635a;font:600 11px/1.7 "Roboto Mono",monospace;text-transform:uppercase;letter-spacing:.06em}
+.release time{color:#fff;display:inline-block}
+.subpage .release{font-size:14px;margin:26px 0}
+.electric h1{font-size:clamp(22px,6.6vw,112px);overflow-wrap:anywhere}
+.electric .concept-box p{color:#bbb;line-height:1.75}
+.project-card:has(img)>:not(img){max-width:60%}
+@media(max-width:600px){.nav-logo img{width:46px;height:46px}.project-card:has(img)>:not(img){max-width:62%}.project-card.basic-lite h3{font-size:5.4vw}.project-card img{top:22%}.project-card .release{letter-spacing:0;font-size:10px}.hero-machine.reveal{opacity:.42}.project-card:is(.hybrid-lite,.hybrid,.tune) h3{font-size:5.4vw}}

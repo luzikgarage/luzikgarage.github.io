@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luzikgarage.github.io/sitemap.xml

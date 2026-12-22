@@ -1,0 +1,15 @@
+:root{--base:#050505;--mint:#ff5147;--line:#343434;--muted:#bbb}
+body{background:radial-gradient(ellipse at 60% 35%,#290303,transparent 58%),#050505}
+header,.panel,dialog{background:#0b0b0b;border-color:#312525;border-radius:0}
+.brand span,.introbox h2,.ranks h2{font:800 21px Orbitron,Space,sans-serif}
+.brand small{font:10px "Roboto Mono";letter-spacing:1px}
+.game-title{text-align:center;font:12px "Roboto Mono",monospace;letter-spacing:2px;color:#ccc;margin:32px 0 0}
+.introbox{max-width:560px}.introbox h2{font-size:clamp(22px,3vw,34px);margin-top:20px}
+.introbox .primary,.results .primary,.ranks .primary{background:#d51919;color:white}
+.introbox .art{box-shadow:inset 0 -35px 36px -17px #0b0b0b}
+.secondary,.square,.tabs button,.tools .square{background:#191919;border-color:#383838}
+.actions button,.tabs button,.square{border-radius:3px}
+body:has(.playing) .game-title{display:none}
+@media(min-width:981px){.ranks{width:94%;margin:auto}}
+@media(max-width:700px){.game-title{margin:8px 0;font-size:10px;letter-spacing:1px}.brand span{font-size:14px}.brand small{font-size:7px}.intro.wrap{padding-top:12px}}
+

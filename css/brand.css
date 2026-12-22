@@ -1,0 +1,7 @@
+@font-face{font-family:"Orbitron";src:url(../fonts/orbitron-latin-wght-normal.woff2);font-weight:100 900;font-display:swap;}
+@font-face{font-family:"Roboto Mono";src:url(../fonts/roboto-mono-latin-ext-wght-normal.woff2);font-weight:100 900;font-display:swap;unicode-range:U+0100-024F;}
+@font-face{font-family:"Roboto Mono";src:url(../fonts/roboto-mono-latin-wght-normal.woff2);font-weight:100 900;font-display:swap;}
+.rail{display:flex;flex-direction:column;position:fixed;right:1.5vw;top:50%;transform:translateY(-50%);z-index:30;background:#0a0a0a;border:1px solid #333}
+.rail a{width:46px;height:48px;display:grid;place-items:center;color:#fff}
+.rail a:hover,.rail a:focus-visible{background:#cd1414}
+@media(max-width:980px){.rail{position:static;transform:none;flex-direction:row;justify-content:center;border:none;background:transparent;margin-top:8px}body:has(.playing) .rail{display:none}}

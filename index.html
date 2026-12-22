@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Luzik Garage – Diagnostyka samochodowa OBD2, oprogramowanie i mechanika</title>
+<meta name="description" content="Daniel z Luzik Garage łączy mechanikę z programowaniem. Poznaj jego autorski system diagnostyki OBD2 Luzik Garage Diagnostics w wersjach Basic LITE, Basic i PRO.">
+<link rel="canonical" href="https://luzikgarage.github.io/">
+<meta property="og:title" content="Luzik Garage – Diagnostyka samochodowa OBD2, oprogramowanie i mechanika">
+<meta property="og:description" content="Daniel z Luzik Garage łączy mechanikę z programowaniem. Poznaj jego autorski system diagnostyki OBD2 Luzik Garage Diagnostics w wersjach Basic LITE, Basic i PRO.">
+<meta property="og:url" content="https://luzikgarage.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Luzik Garage">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://luzikgarage.github.io/assets/lg.png">
+<meta property="og:image:alt" content="Logo Luzik Garage z żółtą koroną">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Luzik Garage – Diagnostyka samochodowa OBD2, oprogramowanie i mechanika">
+<meta name="twitter:description" content="Daniel z Luzik Garage łączy mechanikę z programowaniem. Poznaj jego autorski system diagnostyki OBD2 Luzik Garage Diagnostics w wersjach Basic LITE, Basic i PRO.">
+<meta name="twitter:image" content="https://luzikgarage.github.io/assets/lg.png">
+<meta name="twitter:image:alt" content="Logo Luzik Garage">
+<link rel="icon" href="assets/lg.svg">
+<link rel="stylesheet" href="css/brand.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://luzikgarage.github.io/#organization",
+  "name": "Luzik Garage",
+  "url": "https://luzikgarage.github.io",
+  "description": "Daniel z Luzik Garage łączy mechanikę z programowaniem. Poznaj jego autorski system diagnostyki OBD2 Luzik Garage Diagnostics w wersjach Basic LITE, Basic i PRO.",
+  "logo": "https://luzikgarage.github.io/assets/lg.png",
+  "sameAs": [
+    "https://github.com/luzikgarage"
+  ],
+  "member": {
+    "@type": "Person",
+    "@id": "https://luzikgarage.github.io/#daniel",
+    "name": "Daniel",
+    "url": "https://luzikgarage.github.io/#garage",
+    "description": "Twórca Luzik Garage Diagnostics. Z projektem Basic LITE zajął 4. miejsce w TechStart."
+  }
+}
+</script>
+<link rel="preload" href="assets/lg.svg" as="image">
+<noscript><style>#boot{display:none}.nav,.reveal{transform:none!important;opacity:1!important}</style></noscript>
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursorTrail"></div>
+<div id="boot">
+  <div class="boot-noise"></div>
+  <canvas id="bootCanvas"></canvas>
+  <div class="boot-top"><span><img src="assets/lg.svg" alt="Luzik Garage" width="32" height="32"> // CORE SYSTEM</span><span id="bootClock">00:00:00</span></div>
+  <div class="boot-core">
+    <div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div>
+    <img class="boot-logo" src="assets/lg.svg" alt="Luzik Garage" width="262" height="262">
+    <div class="boot-name">LUZIK GARAGE</div>
+  </div>
+  <div class="boot-terminal" id="bootTerminal"></div>
+  <div class="boot-progress"><span id="bootStatus">INITIALIZING SYSTEM</span><b id="bootPercent">0%</b><div><i id="bootBar"></i></div></div>
+</div>
+
+<header class="nav">
+  <a class="nav-logo" aria-label="Luzik Garage" href="#home"><img src="assets/lg.svg" alt="" width="56" height="56"><span>LUZIK GARAGE</span></a>
+  <nav>
+    <a href="#home">01 / HOME</a>
+    <a href="#garage">02 / PROJECT</a>
+    <a href="#diagnostics">03 / DIAGNOSTICS</a>
+    <a href="#versions">04 / VERSIONS</a>
+    <a href="#partnerzy">05 / PARTNERZY</a>
+    <a href="#gry">06 / ARCADE</a>
+    <a href="#contact">07 / CONTACT</a>
+  </nav>
+  <button class="menu-btn" aria-label="Menu"><span></span><span></span></button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <canvas id="heroCanvas"></canvas>
+  <div class="hero-grid"></div>
+  <div class="hero-copy reveal">
+    <div class="eyebrow"><i></i> INDEPENDENT AUTOMOTIVE PROJECT / 2026</div>
+    <h1>BUILD<br><em>THE</em><strong>TOOL.</strong></h1>
+    <p>Własny system diagnostyczny. Własny kierunek. Budowany od zera.<br>Nie czekam, aż ktoś zrobi go za mnie.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#diagnostics">EXPLORE DIAGNOSTICS <span>↗</span></a>
+      <a class="btn ghost" href="#versions">VIEW VERSIONS <span>↓</span></a>
+    </div>
+  </div>
+  <div class="hero-machine reveal">
+    <div class="machine-ring r1"></div><div class="machine-ring r2"></div><div class="machine-ring r3"></div>
+    <div class="machine-core"><img src="assets/lg.svg" alt="Luzik Garage" width="165" height="165"><small>GARAGE<br>CORE</small></div>
+    <div class="machine-data"><span>CORE</span><b>ONLINE</b><span>STATUS</span><b>BUILDING</b></div>
+  </div>
+  <div class="hero-scroll">SCROLL TO EXPLORE <span>↓</span></div>
+  <div class="hero-code"><img src="assets/lg.svg" alt="Luzik Garage" width="24" height="24">.001 / SYSTEM / 192.0.0.1<br>NO LIMITS / NO TEMPLATE / OWN BUILD</div>
+</section>
+
+<section class="section split" id="garage"><div class="section-head reveal"><span>01</span><h2>THE PROJECT</h2></div><div class="split-grid"><div class="reveal"><div class="eyebrow">LUZIK GARAGE / FROM ZERO</div><h3>Nie kolejny skaner.<br><strong>Własny system.</strong></h3><p>Mam na imię Daniel. W Luzik Garage łączę mechanikę samochodową z programowaniem. Tworzę Luzik Garage Diagnostics, bo po odczytaniu kodu błędu chcę wiedzieć, co sprawdzić w aucie i dlaczego.</p>
+<p>Zaczynam od diagnostyki OBD2 i samochodów grupy VAG. W aplikacji rozwijam bibliotekę kodów usterek, podgląd parametrów i narzędzia do pracy z konkretnym autem.</p>
+<a class="award" href="pages/basic-lite.html"><strong>04</strong><span>TECHSTART<br>Z Luzik Garage Diagnostics Basic LITE zająłem 4. miejsce.</span> ↗</a></div><div class="terminal-card reveal"><div class="terminal-top"><span></span><span></span><span></span><b>LG_DIAGNOSTICS</b></div><div class="terminal-body"><p>&gt; booting luzik_garage_diagnostics...</p><p>&gt; loading diagnostic core</p><p>&gt; VAG module .............. <strong>ONLINE</strong></p><p>&gt; DTC database ............ <strong>ONLINE</strong></p><p>&gt; vehicle communication .. <strong>DEVELOPMENT</strong></p><p class="terminal-cursor">&gt; system status: BUILDING_</p></div></div></div></section>
+
+<section class="section dark" id="diagnostics"><div class="section-head reveal"><span>02</span><h2>DIAGNOSTICS CORE</h2></div><div class="diag-intro reveal"><div><div class="eyebrow">CURRENT BUILD</div><h3>Od systemu do<br><strong>realnego narzędzia.</strong></h3></div><p>Wybierasz samochód, odczytujesz kod usterki i sprawdzasz jego opis. Kolejny krok to porównanie objawów z parametrami pracy silnika. Tak projektuję kolejne ekrany Luzik Garage Diagnostics.</p></div><div class="diag-grid"><article class="diag-box reveal"><small>CORE 01</small><h4>VAG</h4><p>Pierwszy obszar rozwoju: Volkswagen, Audi, SEAT i Škoda.</p><b>ACTIVE</b></article><article class="diag-box reveal"><small>CORE 02</small><h4>DTC</h4><p>Baza kodów i informacje potrzebne do dalszej diagnostyki.</p><b>ACTIVE</b></article><article class="diag-box reveal"><small>CORE 03</small><h4>VEHICLE DATA</h4><p>Struktura danych pojazdów i modułów przygotowana pod kolejne etapy.</p><b>BUILDING</b></article><article class="diag-box reveal"><small>CORE 04</small><h4>COMMUNICATION</h4><p>Warstwa komunikacji z elektroniką pojazdu rozwijana jako osobny moduł.</p><b>BUILDING</b></article></div></section>
+
+<section class="section" id="versions"><div class="section-head reveal"><span>03</span><h2>THE ROADMAP</h2></div><div class="project-grid">
+<a class="project-card reveal basic-lite" href="pages/basic-lite.html"><img loading="lazy" src="assets/lite/01.png" alt=""><span>01 / MOBILE</span><h3>BASIC LITE</h3><div class="release">Planowana premiera <time datetime="2027-01-28">28 stycznia 2027</time></div><p>Przełomem w Basic LITE jest mój autorski asystent LG Diag Helper. Opisz objawy, a pomoże Ci znaleźć przyczynę usterki i krok po kroku przejść przez naprawę.</p><b>ZOBACZ GALERIĘ →</b></a>
+<a class="project-card reveal basic" href="pages/basic.html"><span>02 / FOUNDATION</span><h3>BASIC</h3><div class="release">Prototyp w budowie</div><p>Buduję prototyp BASIC. Będzie to mały, smukły tablet diagnostyczny z kablem i portem USB-C.</p><b>POZNAJ PROJEKT →</b></a>
+<a class="project-card reveal pro" href="pages/pro.html"><img loading="lazy" src="assets/pro-04/02.png" alt=""><span>03 / EXPANSION</span><h3>PRO</h3><div class="release">Planowana premiera <time datetime="2027-07-14">14 lipca 2027</time></div><p>Kokpit, parametry PID, sesje i baza sterowników. Porównaj interfejsy PRO 0.4 i 0.3 na 34 zrzutach ekranu.</p><b>ZOBACZ GALERIĘ →</b></a>
+<a class="project-card reveal max" href="pages/max.html"><span>04 / VISION</span><h3>MAX</h3><p>Docelowa wizja systemu, który połączy kolejne moduły diagnostyczne w jednym środowisku.</p><b>POZNAJ PROJEKT →</b></a>
+<a class="project-card reveal tune" href="pages/tune.html"><span>05 / NEXT TOOL</span><h3>DIAGNOSTICS TUNE</h3><div class="release">Planowana premiera <time datetime="2027-03-18">18 marca 2027</time></div><p>W Diagnostics Tune rozwijam narzędzie do analizy map i danych kalibracyjnych sterowników silnika.</p><b>POZNAJ PROJEKT →</b></a>
+<a class="project-card reveal hybrid-lite" href="pages/hybrid-lite.html"><span>06 / CONCEPT</span><h3>e-Diagnostic&amp;Hybrid LITE</h3><div class="release">Planowana premiera <time datetime="2027-10">październik 2027</time></div><p>To pierwsza koncepcja aplikacji do diagnostyki hybryd i aut elektrycznych. Pracuję nad własną metodą, którą próbuję opatentować.</p><b>POZNAJ PROJEKT →</b></a>
+<a class="project-card reveal hybrid" href="pages/hybrid.html"><span>07 / EXPANSION</span><h3>e-Diagnostic&amp;Hybrid</h3><div class="release">Planowana premiera <time datetime="2028-06">czerwiec 2028</time></div><p>Rozszerzona wersja aplikacji do diagnostyki hybryd i samochodów elektrycznych. Chcę w niej ułatwić dokładniejszą analizę usterek napędu elektrycznego.</p><b>POZNAJ PROJEKT →</b></a>
+</div></section>
+<section class="manifesto">
+  <div class="manifesto-noise"></div>
+  <span class="reveal">LUZIK GARAGE</span>
+  <h2 class="reveal">DON'T WAIT<br>FOR THE PERFECT<br><em>MOMENT.</em></h2>
+  <p class="reveal">Build the first version. Break it. Learn. Build it again.</p>
+</section>
+
+<section class="section" id="partnerzy">
+<div class="section-head reveal"><span>04 / LUZIK GARAGE DIAGNOSTICS</span><h2>Partnerzy projektu</h2></div>
+<p>Firmy wspierające rozwój niezależnej technologii diagnostycznej.</p>
+<div class="partners reveal"><div><img src="assets/botland.jpg" alt="Botland" loading="lazy"></div><div><img src="assets/tme.png" alt="TME – Transfer Multisort Elektronik" loading="lazy"></div></div>
+<p>Dziękujemy firmom, które poprzez wsparcie sprzętowe przyczyniają się do rozwoju Luzik Garage Diagnostics, umożliwiając prowadzenie testów, budowę prototypów oraz rozwijanie nowych funkcjonalności systemu.</p></section>
+<section class="section" id="gry"><div class="section-head reveal"><span>05 / LUZIK GARAGE</span><h2>GARAGE ARCADE</h2></div>
+<p>Sprawdź wiedzę o diagnostyce, zmień bieg w idealnym momencie albo rozwiąż zagadkę na parkingu. Wybierz jedną z 10 gier. Rekordy zapisujesz w tej przeglądarce.</p>
+<div class="tiles"><a href="gry/quiz.html" class="tile reveal"><div class="poster " style="--x:0%;--y:0%"></div><div><small>01 / WIEDZA</small><h3>Quiz diagnosty</h3><p>32 pytania z motoryzacji i diagnostyki. Zdobądź 92 pkt.</p><b>ZAGRAJ ↗</b></div></a>
+<a href="gry/shift.html" class="tile reveal"><div class="poster " style="--x:100%;--y:0%"></div><div><small>02 / REFLEKS</small><h3>Idealny bieg</h3><p>Traf w zielone pole i zmień bieg w idealnym momencie.</p><b>ZAGRAJ ↗</b></div></a>
+<a href="gry/memory.html" class="tile reveal"><div class="poster " style="--x:0%;--y:100%"></div><div><small>03 / PAMIĘĆ</small><h3>Pamięć mechanika</h3><p>Odkrywaj karty i połącz w pary części samochodowe.</p><b>ZAGRAJ ↗</b></div></a>
+<a href="gry/race.html" class="tile reveal"><div class="poster " style="--x:100%;--y:100%"></div><div><small>04 / ZRĘCZNOŚĆ</small><h3>Nocny sprint</h3><p>Omijaj auta i zbieraj błyskawice na nocnej trasie.</p><b>ZAGRAJ ↗</b></div></a>
+<a href="gry/pit.html" class="tile reveal"><div class="poster extra" style="--x:0%;--y:0%"></div><div><small>05 / NA CZAS</small><h3>Pit stop</h3><p>Dokręć 20 śrub na czterech kołach. Liczy się każda sekunda.</p><b>ZAGRAJ ↗</b></div></a>
+<a href="gry/spark.html" class="tile reveal"><div class="poster extra" style="--x:100%;--y:0%"></div><div><small>06 / LOGIKA</small><h3>Iskra</h3><p>Obracaj przewody, aż prąd dotrze do reflektora.</p><b>ZAGRAJ ↗</b></div></a>
+<a href="gry/code.html" class="tile reveal"><div class="poster extra" style="--x:0%;--y:50%"></div><div><small>07 / PAMIĘĆ</small><h3>Kod zapłonu</h3><p>Powtórz coraz dłuższe sekwencje świateł i dźwięków.</p><b>ZAGRAJ ↗</b></div></a>
+<a href="gry/parking.html" class="tile reveal"><div class="poster extra" style="--x:100%;--y:50%"></div><div><small>08 / LOGIKA</small><h3>Wyjazd z parkingu</h3><p>Przesuwaj auta i uwolnij żółte coupé z zatłoczonego parkingu.</p><b>ZAGRAJ ↗</b></div></a>
+<a href="gry/jump.html" class="tile reveal"><div class="poster extra" style="--x:0%;--y:100%"></div><div><small>09 / ZRĘCZNOŚĆ</small><h3>Turbo skok</h3><p>Przeskakuj bariery terenówką i łap gwiazdy nad trasą.</p><b>ZAGRAJ ↗</b></div></a>
+<a href="gry/lights.html" class="tile reveal"><div class="poster extra" style="--x:100%;--y:100%"></div><div><small>10 / REFLEKS</small><h3>Zielone światło</h3><p>Ruszaj na zielonym. Sprawdź czas reakcji w pięciu startach.</p><b>ZAGRAJ ↗</b></div></a>
+</div></section>
+<section class="section split" id="contact"><div class="section-head reveal"><span>06</span><h2>CONTACT</h2></div><div class="contact-grid"><div class="reveal"><div class="eyebrow">LUZIK GARAGE</div><h3>Chcesz zobaczyć,<br><strong>dokąd to zmierza?</strong></h3><p>Projekt jest rozwijany etapami. Jeśli interesuje Cię współpraca, sprzęt testowy albo sam kierunek Luzik Garage Diagnostics — napisz.</p></div><div class="contact-card reveal"><p><small>EMAIL</small><a href="mailto:luzikgarage@gmail.com">luzikgarage@gmail.com</a></p><p><small>FACEBOOK</small><a href="https://www.facebook.com/profile.php?id=61594695718135" target="_blank" rel="noopener noreferrer" aria-label="Facebook Luzik Garage" title="Facebook Luzik Garage">Luzik Garage</a></p><p><small>INSTAGRAM</small><a href="https://www.instagram.com/luzik_garage/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @luzik_garage" title="Instagram @luzik_garage">@luzik_garage</a></p><p><small>TIKTOK</small><a href="https://www.tiktok.com/@luzikgarage" target="_blank" rel="noopener noreferrer" aria-label="TikTok @luzikgarage" title="TikTok @luzikgarage">@luzikgarage</a></p></div></div></section>
+</main>
+
+<footer>
+  <span>© 2026 LUZIK GARAGE</span>
+  <span>BUILT FROM ZERO / POLAND</span>
+  <span><img src="assets/lg.svg" alt="Luzik Garage" width="30" height="30"> SYSTEM // ONLINE</span>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
